@@ -1,0 +1,18 @@
+第一步：以管理员身份打开 PowerShell
+按下 Win 键
+输入 PowerShell
+右键 Windows PowerShell → 以管理员身份运行
+第二步：执行这条命令
+复制粘贴到管理员 PowerShell 里，回车：
+powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+第三步：确认权限
+出现提示时，输入 Y 再回车。
+然后重新运行你的项目
+关闭所有终端，重新打开：
+bash
+运行
+npm run dev
+就能正常启动了。
+
+
